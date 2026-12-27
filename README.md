@@ -1,0 +1,25 @@
+### Hi, I'm Tejashvi 👋
+
+Software engineer who builds secure, reliable full-stack products, from the database to deployment.
+Final-year B.Tech (CSE, Data Science) in Pune, graduating 2027, and open to software engineering roles.
+
+- 🛡️ Interested in application security: I review and harden the systems I build
+- 🧱 Day to day: backend APIs, data models, integrations and the tests that keep them honest
+- 🌐 Portfolio: **[tejashvitiwari.com](https://tejashvitiwari.com)** · [LinkedIn](https://www.linkedin.com/in/tejashvitiwari) · tejashviwork@gmail.com
+
+---
+
+### 🔨 100 Builds
+
+One working project every weekday until mid-May 2027. Each build gets its own repository, tests, and notes on what I learned.
+
+<!-- builds:start -->
+[![100 Builds: 1 of 100 built](https://tejashvitiwari.com/builds/og.jpg?v=1)](https://tejashvitiwari.com/builds/)
+
+**[100 Builds](https://tejashvitiwari.com/builds/)** · one working project every weekday · `▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱` **1/100**
+
+- **#001 Header Doctor** (JavaScript, Node): Grades a site's HTTP security headers, explains each problem in plain English, and writes the exact fix for nginx, Express or Netlify. [live](https://tejashvi09.github.io/header-doctor/) · [code](https://github.com/tejashvi09/header-doctor)
+- *Up next:* #002 JWT X-ray
+<!-- builds:end -->
+
+<sub>This block is updated automatically from the [builds page](https://tejashvitiwari.com/builds/) every time a build ships.</sub>
